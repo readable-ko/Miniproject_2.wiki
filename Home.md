@@ -16,3 +16,7 @@
 
 ### 3. 회고
 * [회고](https://github.com/readable-ko/Miniproject_2/wiki/회고)
+
+### Who are we
+1. 고영광 (readable-ko)
+2. 김태현 (dron8449)
