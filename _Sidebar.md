@@ -1,0 +1,1 @@
+0. https://github.com/readable-ko/Miniproject_2.wiki.git
