@@ -3,3 +3,12 @@
 **1. 서비스**
 
  * [서비스 상세](https://github.com/readable-ko/Miniproject_2/wiki/서비스-상세)
+ * [사용 가이드](https://github.com/readable-ko/Miniproject_2/wiki/사용-가이드)
+ * [기술 상세](https://github.com/readable-ko/Miniproject_2/wiki/기술-상세)
+
+**2. 협업**
+
+ * [개발 일지](https://github.com/readable-ko/Miniproject_2/wiki/개발-일지)
+ * [프로젝트 참여자](https://github.com/readable-ko/Miniproject_2/wiki/프로젝트-참여자)
+
+**3. [회고](https://github.com/readable-ko/Miniproject_2/wiki/회고)**
