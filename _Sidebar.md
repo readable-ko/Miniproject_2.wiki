@@ -1,1 +1,1 @@
-0. https://github.com/readable-ko/Miniproject_2.wiki.git
+0. [Home](https://github.com/readable-ko/Miniproject_2.wiki.git)
