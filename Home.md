@@ -5,6 +5,10 @@
 
 ### 1. 서비스
 ----------------
-* [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)
+* [사용가이드](https://github.com/readable-ko/Miniproject_2/wiki/사용-가이드)
 * [기술상세](https://github.com/readable-ko/Miniproject_2/wiki/기술-상세)
 * 
+
+
+
+* [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)
