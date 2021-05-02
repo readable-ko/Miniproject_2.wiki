@@ -1,1 +1,1 @@
-0. [Home](https://github.com/readable-ko/Miniproject_2.wiki)
+0. [Home](https://github.com/readable-ko/Miniproject_2/wiki)
