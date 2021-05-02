@@ -5,4 +5,4 @@
 
 ### 1. 서비스
 ----------------
-* [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)**
+* [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)
