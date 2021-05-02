@@ -16,6 +16,3 @@
 
 ### 3. 회고
 * [회고](https://github.com/readable-ko/Miniproject_2/wiki/회고)
-
-### 4. 프로젝트 참여자
-* [참여자](https://github.com/readable-ko/Miniproject_2/wiki/프로젝트-참여자)
