@@ -19,4 +19,4 @@
 
 ### Who are we
 1. 고영광 (readable-ko)
-2. 김태현 (dron8449)
+2. 김태현 (drone8449)
