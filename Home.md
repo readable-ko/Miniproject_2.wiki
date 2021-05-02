@@ -9,6 +9,6 @@
 * [기술상세](https://github.com/readable-ko/Miniproject_2/wiki/기술-상세)
 * [서비스상세](https://github.com/readable-ko/Miniproject_2/wiki/서비스-상세)
 
-
-
+### 2. 협업
+* [프로젝트참여자](https://github.com/readable-ko/Miniproject_2/wiki/프로젝트-참여자)
 * [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)
