@@ -1,1 +1,1 @@
-Welcome to the Miniproject_2 wiki!
+# 잃어버린 반려동물 혼자 찾지 말고 함께 정보를 나누어보아요!
