@@ -7,3 +7,4 @@
 ----------------
 * [개발일지](https://github.com/readable-ko/Miniproject_2/wiki/개발일지)
 * [기술상세](https://github.com/readable-ko/Miniproject_2/wiki/기술-상세)
+* 
