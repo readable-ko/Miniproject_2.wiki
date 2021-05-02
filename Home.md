@@ -1,5 +1,5 @@
 # Home page
-![a](page.png)
+![](https://user-images.githubusercontent.com/70497430/116804314-c4abd780-ab58-11eb-92e6-82f931bfba95.png)
 ### 잃어버린 반려동물 혼자 찾지 말고 함께 정보를 나누어보아요!
 
 
