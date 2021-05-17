@@ -3,7 +3,6 @@
 **1. 서비스**
 
  * [서비스 상세](https://github.com/readable-ko/Miniproject_2/wiki/서비스-상세)
- * [사용 가이드](https://github.com/readable-ko/Miniproject_2/wiki/사용-가이드)
  * [기술 상세](https://github.com/readable-ko/Miniproject_2/wiki/기술-상세)
 
 **2. 협업**
